@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGON - 영웅들의 서사시</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Noto+Serif+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f4f1ea; /* 오래된 양피지, 대리석 느낌의 배경색 */
+            color: #2c2c2c;
+            font-family: 'Noto Serif KR', serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-image: radial-gradient(circle at center, #ffffff 0%, #e6e2d8 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            margin-top: 80px;
+            margin-bottom: 50px;
+        }
+
+        h1.title {
+            font-family: 'Cinzel', serif;
+            font-size: 5rem;
+            color: #b89947; /* 고대 그리스의 금빛 느낌 */
+            margin: 0;
+            letter-spacing: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #5a5a5a;
+            letter-spacing: 5px;
+            margin-top: 10px;
+        }
+
+        .btn-chapter {
+            background-color: #2c2c2c;
+            color: #e6e2d8;
+            border: 2px solid #b89947;
+            padding: 15px 40px;
+            font-size: 1.5rem;
+            font-family: 'Noto Serif KR', serif;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            border-radius: 4px;
+        }
+
+        .btn-chapter:hover {
+            background-color: #b89947;
+            color: #1a1a1a;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(184, 153, 71, 0.4);
+        }
+
+        #story-container {
+            max-width: 800px;
+            margin: 50px 20px;
+            padding: 40px;
+            background-color: rgba(255, 255, 255, 0.7);
+            border-top: 3px solid #b89947;
+            border-bottom: 3px solid #b89947;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            display: none; /* 초기에는 숨김 처리 */
+            opacity: 0;
+            transition: opacity 0.8s ease-in;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        #story-container.visible {
+            display: block;
+            opacity: 1;
+        }
+
+        h2 {
+            color: #1a1a1a;
+            font-size: 1.5rem;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #d4cbb3;
+            padding-bottom: 10px;
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="title">AGON</h1>
+        <div class="subtitle">영웅들의 서사시</div>
+    </header>
+
+    <button class="btn-chapter" onclick="toggleStory()">📜 제 1장 니모스</button>
+
+    <article id="story-container">
+        <h2>📜 제1장: 귀향과 안개 속의 징조</h2>
+        <p>기나긴 전쟁의 화염이 잦아들고, 영웅들은 마침내 고향을 향한 돛을 올리려 했다. 자신의 배로 함께 가자며 손을 내민 라우루스의 제안에, 아라스와 이시도라가 발걸음을 맞추었다. 파도가 부서지는 해변에 당도하니, 그곳에는 거대한 범선과 함께 위풍당당한 일례나가 그들을 기다리고 있었다.</p>
+        <p>그러나 바다는 영웅들을 순순히 보내주지 않았다. 출항과 동시에 기이하고 짙은 안개가 사위를 집어삼켰다. 한 치 앞도 보이지 않는 심연 속에서, 돛대에 매달린 횃불만이 초자연적인 빛을 뿜어내며 타올랐다. 아라스는 그 찬란한 빛에서 아폴론의 징조를 읽어냈다. 빛이 어둠을 밀어내자, 횃불 아래 똬리를 튼 초록빛의 머리 없는 뱀이 그 흉측한 자태를 드러냈다. 라우루스는 그것이 맹독을 품은 아르테미스의 경고임을 직감했다.</p>
+        <p>신들의 뜻에 이끌리듯 파도에 몸을 맡긴 영웅들 앞엔 이윽고 안개가 걷히며 웅장한 바위절벽의 섬이 자태를 드러냈다. 하얀 모래사장 너머, 눈부신 백색 기둥이 도열한 도시와 거대한 궁궐이 그들을 굽어보고 있었다. 아라스의 통찰에 따라, 영웅들은 이곳이 아폴론의 숨결이 닿은 섬이라 여기며 발걸음을 내디뎠다.</p>
+
+        <h2>📜 제2장: 슬픔 없는 장례식과 피의 투기장</h2>
+        <p>신전을 향해 도시를 가로지르는 동안, 영웅들은 묘한 위화감에 휩싸였다. 왕자의 죽음을 애도하는 장례 기간임에도, 거리는 기묘한 활기와 축제의 열기로 들끓고 있었다. 애도를 대신해 피 흘리는 경기가 벌어진다는 사실을 알게 된 영웅들은 진실을 마주하기 위해 궁궐로 향했다.</p>
+        <p>왕과 왕비의 환대 속에서, 라우루스와 일레나는 직접 투기장의 모래를 밟았다. 니모스의 전사들이 짐승처럼 덤벼드는 난전 속에서, 라우루스의 견고한 호위를 받으며 일레나가 폭풍처럼 적들을 휩쓸었다. 승리의 영광을 거머쥔 일레나는 마침내 니모스의 가장 강한 용사와 검을 맞대었다. 하지만 그곳에서 일례나는 뼈아픈 패배를 겪는다.</p>
+        <p>인간의 굴레를 벗어난 듯한 적의 기형적인 힘. 일레나는 그들의 야만적인 완력 뒤에 숨겨진 불길한 기운을 감지했다. 쓰러진 용사의 입에서 흘러나온 것은 '연금술'과 '기이한 약', 그리고 '왕비가 온 뒤로 변해버린 섬'에 대한 섬뜩한 고백이었다.</p>
+
+        <h2>📜 제3장: 갈라진 길과 치유의 성전</h2>
+        <p>진실을 파헤치기 위해 영웅들은 흩어졌다. 라우루스는 상처 입은 전사들을 구호하며 도시에 남아 약의 실체를 추적했고, 신전으로 향한 일레나는 왕자의 시신이 안치된 곳과 '치유의 성전'을 수호하는 테시아의 존재를 알아냈다.</p>
+        <p>그러나 거친 강가에서 영웅들은 뜻밖의 굴욕을 맛본다. 패배에 분노하여 길길이 날뛰는 일레나, 그 모습을 한심하게 바라보는 라우루스, 그리고 한 발짝 물러서서 흥미롭게 구경만 하는 이시도라. 단합하지 못한 영웅들은 강의 시련 앞에서 무릎을 꿇고 말았고, 쫓기듯 허둥지둥 치유의 성전으로 발걸음을 옮겨야 했다.</p>
+        <p>성전에서 일례나는 바다의 님프, 네레이스의 핏줄이라는 자신의 고귀한 신분을 내세워 병자 행세를 하며 테시아를 압박했다. 맹렬한 기세에 마음이 약해진 테시아는 결국 영웅들의 날 선 질문에 입을 열기 시작했다.</p>
+
+        <h2>📜 제4장: 어둠 속의 기습과 제단의 위기</h2>
+        <p>진실에 다가가려는 찰나, 신전에 잠복해 있던 적들의 기습이 시작되었다. 영웅들은 무기를 뽑아 들고 반격하여 적들을 쳐냈고, 우두머리인 하르콘이 등을 보이며 달아났다. 라우루스와 일례나가 짐승처럼 그 뒤를 쫓아 어둠 속으로 뛰어든 사이, 성전에 남겨져 있던 이시도라와 테시아에게 치명적인 독니가 꽂혔다. 쓰러진 두 사람은 어디론가 납치되고 만다.</p>
+        <p>하르콘을 놓치고 돌아온 두 영웅이 마주한 것은 텅 빈 성전뿐이었다. 추적 끝에 사악한 제단을 발견하지만, 그들이 구출할 수 있었던 것은 결박된 이시도라뿐이었다. 테시아의 운명은 아직 어둠 속에 있었다.</p>
+
+        <h2>📜 제5장: 거대한 뱀과의 사투, 그리고 비통한 결말</h2>
+        <p>그 순간, 제단의 어둠을 뚫고 거대한 구렁이가 기습해 왔다. 영웅들은 신화적인 기세를 끌어올려 적을 억누르려 했으나, 뱀이 뿜어내는 압도적인 공포와 사악한 마력 앞에 그들의 고귀한 기백은 헛되이 흩어지고 말았다.</p>
+        <p>절체절명의 위기 속에서 영웅들은 초인적인 방어력을 발휘하여 독아와 꼬리의 맹공을 튕겨내고 살아남는 데에는 성공했다. 그러나 생존은 승리가 아니었다. 뱀의 비늘에 부딪힌 일레나의 팔은 비참하게 부러졌고, 그녀가 휘두르던 고귀한 삼지창마저 산산조각 났다. 이시도라는 뱀이 뿜어낸 독기에 질식하여, 영원히 지혜를 전하던 목소리를 잃어버리고 말았다. 무엇보다 가장 뼈아픈 수치는 라우루스의 몫이었다. 그는 언제나 아르테미스 여신이 자신들을 지켜보고 있으며 승리를 주실 것이라 믿었으나, 이 참혹한 패배 앞에서 그의 굳건했던 신앙은 처음으로 깊은 의심과 수치심에 뒤엉겨 무너져 내렸다.</p>
+        <p>뱀의 둥지 속에서 얽힌 음모를 완전히 끊어내지 못했고, 구해야 할 이를 잃어버린 채 영웅들의 서사는 씁쓸한 패배의 상흔만을 남겼다. 영웅들이 쓰러진 사이, 섬의 마을은 무너졌으며 사교도들이 권력을 탈취했다. 이 모든 재앙의 책임은 영웅들에게 돌려졌고, 그들은 섬사람들의 저주를 받으며 내쫓기듯 배에 올랐다.</p>
+        <p>비통함 속에 출항한 배의 갑판 위에서, 영웅들은 마지막 의식을 거행했다. 부서진 일레나의 삼지창 조각들을 제물로 바치며 신들에게 간구했다. 그 처절한 제물이 닿았는지, 일레나의 부러진 팔이 기적처럼 고쳐지기 시작했고, 이시도라의 굳게 닫혔던 목소리도 천천히, 아주 천천히 치유의 기미를 보이기 시작했다. 하지만 그들의 마음속에 새겨진 패배의 낙인은 여전히 아물지 않은 채였다.</p>
+    </article>
+
+    <script>
+        function toggleStory() {
+            const storyContainer = document.getElementById('story-container');
+            // 클래스 토글을 통해 부드럽게 나타나고 사라지게 만듭니다.
+            if (storyContainer.classList.contains('visible')) {
+                storyContainer.classList.remove('visible');
+                setTimeout(() => { storyContainer.style.display = 'none'; }, 300); // 페이드아웃 후 display none
+            } else {
+                storyContainer.style.display = 'block';
+                // 약간의 지연을 주어 display: block이 적용된 후 opacity 애니메이션이 작동하도록 함
+                setTimeout(() => { storyContainer.classList.add('visible'); }, 10);
+            }
+        }
+    </script>
+</body>
+</html>
